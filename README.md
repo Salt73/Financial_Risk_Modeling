@@ -1,6 +1,20 @@
 ![MasterHead](img/banner4.png)
 
 # Project-Bondora-Financial-risk-modelling-of-European-P2P-lending-platform
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Flask-Prediction_Web_App-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/scikit--learn-1.2.1-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+</p>
+
+> **Quick Start (Web App & JSON API):**
+> ```bash
+> pip install -r requirements.txt
+> python app.py
+> ```
+> Open `http://127.0.0.1:5000` for the interactive web form, or POST JSON to `http://127.0.0.1:5000/api/predict`.
+
 The main purposes of this analysis are to summarize the characteristics of variables that can affect the loan status and to get some ideas about the relationships among variables.
 
 ## Project Summary
